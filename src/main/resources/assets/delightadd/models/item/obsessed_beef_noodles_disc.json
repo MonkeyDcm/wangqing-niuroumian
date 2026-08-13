@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "delightadd:item/obsessed_beef_noodles_disc"
+  }
+}

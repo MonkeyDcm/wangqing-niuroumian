@@ -1,0 +1,5 @@
+.gradle/
+build/
+libs/
+run/
+src/main/resources/assets/delightadd/sounds/music/*.ogg

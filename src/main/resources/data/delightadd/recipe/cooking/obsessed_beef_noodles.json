@@ -1,0 +1,15 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "ingredients": [
+    "farmersdelight:raw_pasta",
+    "farmersdelight:beef_patty",
+    "farmersdelight:onion",
+    "minecraft:carrot",
+    "rusticdelight:bell_pepper_slice_green"
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "id": "delightadd:obsessed_beef_noodles"
+  }
+}

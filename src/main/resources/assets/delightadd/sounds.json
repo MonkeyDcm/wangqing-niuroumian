@@ -1,0 +1,10 @@
+{
+  "music_disc.obsessed_beef_noodles": {
+    "sounds": [
+      {
+        "name": "delightadd:music/obsessed_beef_noodles",
+        "stream": true
+      }
+    ]
+  }
+}
